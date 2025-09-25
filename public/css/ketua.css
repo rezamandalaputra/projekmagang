@@ -1,0 +1,280 @@
+.navbar-brand a span {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+   
+   body {
+        font-family: '', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6;
+        color: #333;
+        margin: 0;
+        font-size: 14px;
+    }
+
+    /* Main Layout Header */
+    .app-header {
+        background-color: #ffffff;
+        padding: 0 30px;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 65px;
+    }
+
+    .header-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: #d32f2f;
+    }
+
+    .header-title i {
+        margin-right: 10px;
+    }
+
+    .user-menu {
+        display: flex;
+        align-items: center;
+    }
+
+    .user-name {
+        margin-right: 20px;
+        font-weight: 500;
+    }
+
+   .logout-form button {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+    text-decoration: none;  /* HILANGKAN GARIS BAWAH */
+    outline: none;          /* HILANGKAN GARIS FOKUS */
+}
+
+.logout-form button:focus,
+.logout-form button:active {
+    outline: none;
+    box-shadow: none;
+    text-decoration: none;
+}
+
+
+
+    /* Main Content Area */
+    .main-content {
+        padding: 30px;
+    }
+
+    /* General Card Styling */
+    .card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        padding: 25px;
+        margin-bottom: 25px;
+    }
+
+    .card-header {
+        border-bottom: 1px solid #eee;
+        padding-bottom: 15px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .card-title {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .card-title i {
+        margin-right: 10px;
+        color: #d32f2f;
+    }
+
+    /* Profile Info Styling */
+    .profile-info {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 10px 20px;
+    }
+
+    .profile-info dt {
+        font-weight: 600;
+        color: #555;
+    }
+
+    .profile-info dd {
+        margin: 0;
+        color: #333;
+    }
+
+    /* Leave Info Card Styling */
+    .leave-info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        text-align: center;
+    }
+
+    .leave-info-item h3 {
+        font-size: 28px;
+        margin: 0 0 5px 0;
+        color: #d32f2f;
+    }
+
+    .leave-info-item p {
+        margin: 0;
+        color: #757575;
+        font-weight: 500;
+    }
+
+    /* Button for New Leave Application */
+    .btn-new-leave {
+        background-color: #28a745;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn-new-leave:hover {
+        background-color: #218838;
+    }
+
+    /* History Table Styling */
+    .history-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .history-table th, .history-table td {
+        padding: 12px 15px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    .history-table th {
+        background-color: #f9f9f9;
+        font-weight: 600;
+    }
+
+    .status-badge {
+        padding: 5px 10px;
+        border-radius: 15px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .status-disetujui {
+        background-color: #d4edda;
+        color: #155724;
+    }
+
+    .status-ditolak {
+        background-color: #f8d7da;
+        color: #721c24;
+    }
+
+    .status-menunggu {
+        background-color: #fff3cd;
+        color: #856404;
+    }
+
+   .navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 0 30px;
+    height: 65px;
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+/* Logo */
+.navbar-logo {
+    height: 46px;
+    width: auto;
+    margin-right: 10px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.navbar-brand a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #d32f2f !important;
+    text-decoration: none;
+}
+
+/* Menu Tengah */
+.navbar-nav {
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar-nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar-nav a:hover,
+.navbar-nav a.active {
+    background-color: #fdecec;
+    color: #d32f2f !important;
+    border-bottom: 3px solid #d32f2f;
+    font-weight: 600;
+}
+
+.navbar-nav i {
+    margin-right: 6px;
+}
+
+/* User & Logout */
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-user .user-name {
+    font-weight: 500;
+}
+    /* Hapus header lama */
+    .app-header { display: none; }
+
+
+
+    .history-table td {
+        vertical-align: middle; /* Membuat semua konten di sel lurus di tengah */
+    }
+

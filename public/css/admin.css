@@ -1,0 +1,225 @@
+/* Gaya khusus untuk layout Admin */
+
+/* Styling untuk menu navigasi utama di navbar */
+.navbar-nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+}
+
+.navbar-nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    /* Menambahkan border transparan agar layout tidak bergeser saat aktif */
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+/* --- PERUBAHAN DI SINI --- */
+
+/* Efek saat mouse diarahkan ke menu (hover) */
+.navbar-nav a:hover {
+    background-color: #fdecec;
+    color: #d32f2f;
+}
+
+/* Efek untuk menu yang sedang aktif */
+.navbar-nav a.active {
+    background-color: #fdecec; /* Latar belakang tetap ada */
+    color: #d32f2f; /* Warna teks tetap merah */
+    border-bottom: 3px solid #d32f2f; /* Garis bawah ditambahkan */
+    font-weight: 600; /* Ditebalkan agar lebih jelas */
+}
+
+.navbar-nav i {
+    margin-right: 8px;
+}
+
+.navbar-logo {
+    height: 46px;
+    width: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+    object-fit: contain;
+}
+
+/* Pastikan brand container fleksibel */
+.navbar-brand a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Styling khusus untuk Upload TTD */
+.upload-ttd-card {
+    max-width: 700px;
+    margin: 20px auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.upload-ttd-card .card-header {
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+    color: #d32f2f;
+    padding: 1.5rem;
+}
+
+.upload-ttd-card .card-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.upload-ttd-card .card-title i {
+    margin-right: 0.5rem;
+}
+
+.upload-ttd-card .card-body {
+    padding: 2rem;
+}
+
+.card-description {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.alert {
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.375rem;
+}
+
+.alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.alert ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.file-upload-wrapper {
+    position: relative;
+    margin-top: 0.5rem;
+}
+
+.file-upload-wrapper input[type="file"] {
+    display: none;
+}
+
+.file-upload-label {
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.file-upload-label:hover {
+    border-color: #d32f2f;
+    background-color: #fef8f8;
+}
+
+.file-upload-label i {
+    font-size: 1.5rem;
+    color: #d32f2f;
+    margin-right: 1rem;
+}
+
+.file-upload-label span {
+    font-weight: 500;
+    color: #555;
+}
+
+.form-text {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+    color: #6c757d;
+}
+
+.preview-container {
+    margin-top: 1rem;
+}
+
+.preview-container p {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.preview-container img {
+    max-width: 250px;
+    max-height: 100px;
+    border: 1px solid #eee;
+    padding: 5px;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    background: #f9f9f9;
+    object-fit: contain;
+}
+
+.form-actions {
+    margin-top: 1.5rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+    text-align: right;
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 0.375rem;
+    transition: all 0.15s ease-in-out;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #d32f2f;
+    border-color: #d32f2f;
+}
+
+.btn-primary:hover {
+    color: #fff;
+    background-color: #b71c1c;
+    border-color: #a51c1c;
+}
+
+.btn-primary i {
+    margin-right: 0.5rem;
+}

@@ -1,0 +1,328 @@
+/* ================================== */
+/* GAYA NAVIGASI UTAMA & RESPONSIVE    */
+/* ================================== */
+
+/* --- MENU NAVIGASI TENGAH --- */
+.navbar-nav-center {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar-nav-center a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav-center a:hover {
+    background-color: #fdecec;
+    color: #d32f2f;
+}
+
+.navbar-nav-center a.active {
+    background-color: #fdecec;
+    color: #d32f2f;
+    border-bottom: 3px solid #d32f2f;
+    font-weight: 600;
+}
+
+/* --- NAMA USER DI NAVBAR --- */
+.navbar-user .user-name-link {
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+}
+
+/* ================================== */
+/* GAYA KHUSUS KONTEN DASHBOARD       */
+/* ================================== */
+
+/* General Card Styling */
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-title i {
+    color: #d32f2f;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+/* Profile Grid */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 2rem;
+}
+
+.profile-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f0f0f0;
+    align-items: flex-start;
+}
+
+.profile-row.full-width {
+    grid-column: 1 / -1;
+}
+
+.profile-row:last-child {
+    border-bottom: none;
+}
+
+.profile-label {
+    font-weight: 500;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.profile-value {
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Leave Info Grid */
+.leave-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    text-align: center;
+}
+
+.leave-info-item {
+    padding: 1rem 0.5rem;
+}
+
+.leave-info-item h3 {
+    font-size: 2rem;
+    margin: 0 0 4px 0;
+    color: #d32f2f;
+}
+
+.leave-info-item p {
+    margin: 0;
+    color: #6c757d;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Buttons */
+.btn-edit-profile {
+    background-color: #fff;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+}
+
+.btn-edit-profile:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-new-leave {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+}
+
+.btn-new-leave:hover {
+    background-color: #218838;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.btn-detail,
+.btn-download {
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 0.8rem;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease;
+}
+
+.btn-detail:hover, .btn-download:hover {
+    opacity: 0.85;
+}
+
+.btn-detail {
+    background-color: #6c757d;
+}
+
+.btn-download {
+    background-color: #fd7e14;
+}
+
+/* History Table */
+.table-responsive {
+    overflow-x: auto;
+}
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.85rem;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #dee2e6;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.history-table th {
+    background-color: #fee2e2;
+    color: #333;
+    font-weight: 600;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-disetujui {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-ditolak {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-menunggu {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* ================================== */
+/* ATURAN RESPONSIVE (UNTUK HP)       */
+/* ================================== */
+@media (max-width: 991px) {
+    /* Menu tengah akan turun ke bawah dan memenuhi layar */
+    .navbar-container {
+        flex-wrap: wrap;
+    }
+
+    .navbar-nav-center {
+        order: 3; /* Pindahkan ke baris bawah */
+        width: 100%;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+        
+        position: static;
+        transform: none;
+        left: auto;
+        
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Sesuaikan tinggi navbar agar tidak terpotong */
+    .navbar {
+        height: auto;
+        padding-bottom: 10px;
+    }
+
+    body {
+        /* Beri ruang lebih banyak untuk navbar yang lebih tinggi */
+        padding-top: 100px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Di layar tablet, buat layout profil & info cuti menjadi 1 kolom */
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    .leave-info-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .leave-info-item {
+        border-bottom: 1px solid #f0f0f0;
+        padding: 0.75rem 0;
+    }
+    .leave-info-item:last-child {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Di layar sangat kecil, sembunyikan teks menu, sisakan icon */
+    .navbar-nav-center a span {
+        display: none;
+    }
+    .navbar-nav-center a {
+        padding: 8px 10px;
+    }
+}

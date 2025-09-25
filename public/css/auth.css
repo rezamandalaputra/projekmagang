@@ -1,0 +1,222 @@
+/* General Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fdecec 0%, #f9f9f9 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0;
+    color: #333;
+}
+
+/* Auth Container Styling */
+.auth-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+/* Header Styling */
+.auth-header {
+    margin-bottom: 20px;
+}
+.auth-header .logo {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.auth-header h1 {
+    font-size: 22px;
+    margin: 0 0 5px 0;
+    color: #d32f2f;
+}
+.auth-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #757575;
+}
+
+/* Tab Navigation Styling */
+.tabs {
+    display: flex;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 25px;
+}
+.tab-link {
+    flex: 1;
+    padding: 12px;
+    text-decoration: none;
+    color: #757575;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+.tab-link.active {
+    color: #d32f2f;
+    border-bottom-color: #d32f2f;
+}
+.tab-link:not(.active):hover {
+    color: #333;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Wrapper untuk semua input yang punya ikon */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Ikon di sebelah kiri (user, email, dll) */
+.input-wrapper .input-icon {
+    position: absolute;
+    left: 15px;
+    color: #9e9e9e;
+}
+
+/* Ikon mata di sebelah kanan */
+.input-wrapper .toggle-password {
+    position: absolute;
+    right: 15px;
+    cursor: pointer;
+    color: #9e9e9e;
+    transition: color 0.2s ease;
+}
+.input-wrapper .toggle-password:hover {
+    color: #333;
+}
+
+/* Styling untuk semua input di dalam wrapper */
+.input-wrapper input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+.input-wrapper input:focus {
+    outline: none;
+    border-color: #d32f2f;
+}
+
+/* Beri ruang untuk ikon di kiri */
+.input-wrapper input.has-icon-left {
+    padding-left: 45px;
+}
+/* Beri ruang untuk ikon di kanan */
+.input-wrapper input.has-icon-right {
+    padding-right: 45px;
+}
+
+/* Error Message Styling */
+.error-message {
+    color: #d32f2f;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Button Styling */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+.btn-submit:hover {
+    background-color: #b71c1c;
+}
+
+/* Footer Links Styling */
+.auth-footer {
+    margin-top: 20px;
+    font-size: 14px;
+}
+.auth-footer a {
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: 600;
+}
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ======================================== */
+/* ATURAN RESPONSIVE (MOBILE & TABLET)      */
+/* ======================================== */
+
+/* Aturan ini hanya aktif jika lebar layar 991px atau kurang */
+@media (max-width: 991px) {
+
+    /* 1. Membuat Navbar Fleksibel */
+    .navbar-container {
+        flex-wrap: wrap; /* Izinkan item di navbar untuk turun ke baris baru */
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    /* 2. Mengatur Posisi Menu Navigasi */
+    .navbar-nav {
+        order: 3; /* Pindahkan menu ke urutan terakhir */
+        width: 100%; /* Buat menu memenuhi lebar layar */
+        margin-top: 10px; /* Beri jarak dari logo */
+        padding-top: 10px; /* Beri jarak di atas menu */
+        border-top: 1px solid #eee; /* Beri garis pemisah */
+        
+        /* Hapus pemosisian absolut agar bisa turun ke bawah */
+        position: static;
+        transform: none;
+        left: auto;
+
+        /* Izinkan item menu untuk turun baris jika tidak muat */
+        flex-wrap: wrap;
+        justify-content: center; /* Jaga agar tetap di tengah */
+        gap: 5px;
+    }
+
+    /* 3. Menyesuaikan tinggi Navbar secara otomatis */
+    .navbar {
+        height: auto; /* Biarkan tinggi navbar menyesuaikan kontennya */
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    
+    body {
+        /* Beri ruang lebih untuk navbar yang lebih tinggi di mobile */
+        padding-top: 80px; 
+    }
+
+    /* 4. Mengubah layout 2 kolom menjadi 1 kolom */
+    .profile-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    /* 5. Mengurangi padding agar lebih pas di layar kecil */
+    .main-content, .card-body {
+        padding: 15px;
+    }
+}

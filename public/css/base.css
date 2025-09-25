@@ -1,0 +1,271 @@
+/* General Body Styling */
+
+.navbar-brand a span {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding-top: 60px;
+}
+
+.main-content {
+    padding: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* === NAVBAR UMUM === */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 0 25px;
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+
+.navbar-brand a {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #d32f2f;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-logo {
+    height: 40px;
+    width: auto;
+}
+.navbar-user {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-user .logout-form button {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: 10px;
+    transition: color 0.2s ease;
+}
+.navbar-user .logout-form button:hover {
+    color: #b71c1c;
+}
+/* ======================================== */
+/* STYLE TAMBAHAN UNTUK NAVIGASI TENGAH     */
+/* ======================================== */
+
+.navbar-nav-center {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar-nav-center a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav-center a:hover {
+    background-color: #fdecec;
+    color: #d32f2f;
+}
+
+.navbar-nav-center a.active {
+    background-color: #fdecec;
+    color: #d32f2f;
+    border-bottom: 3px solid #d32f2f;
+    font-weight: 600;
+}
+.navbar-nav-center a i {
+    color: inherit;
+}
+
+/* Perbaikan untuk link nama user */
+.navbar-user .user-name-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.navbar-user .user-name-link:hover {
+    color: #d32f2f;
+}
+/* Main Content Area */
+.main-content {
+    padding: 20px;
+}
+
+/* General Card Styling (UKURAN DIPERKECIL) */
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    padding: 20px; /* Padding umum untuk card */
+}
+
+.card-header {
+    padding: 0 0 15px 0; /* Padding header disesuaikan */
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 1.1rem; /* Ukuran judul disesuaikan */
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-title i {
+    color: #d32f2f;
+}
+
+/* History Table Styling */
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.85rem;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.history-table th {
+    background-color: #fee2e2;
+    color: black;
+}
+
+/* Lainnya */
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-disetujui {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-ditolak {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-menunggu {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.btn {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.btn-secondary { background-color: #6c757d; color: #fff; }
+.btn-secondary:hover { background-color: #5a6268; }
+.btn-success { background-color: #28a745; color: #fff; }
+.btn-success:hover { background-color: #218838; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding-top: 50px; /* Kurangi padding top untuk navbar yang lebih kecil */
+    }
+
+    .navbar {
+        height: 50px;
+        padding: 0 15px; /* Kurangi padding navbar di HP */
+    }
+
+    .navbar-brand a {
+        font-size: 1rem;
+    }
+
+    .navbar-logo {
+        height: 35px;
+    }
+    
+    .main-content {
+        padding: 15px; /* Kurangi padding konten di HP */
+    }
+    
+    /* Sembunyikan tulisan "Halo, [nama]" di HP, sisakan icon logout */
+    .navbar-user .user-name-link span {
+        display: none;
+    }
+}
+
+

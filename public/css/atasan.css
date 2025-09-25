@@ -1,0 +1,120 @@
+/* ======================================== */
+/* STYLE UNTUK NAVIGASI TENGAH      */
+/* ======================================== */
+.navbar-nav-center {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar-nav-center a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+/* Efek saat mouse diarahkan ke menu (hover) */
+.navbar-nav-center a:hover {
+    background-color: #fdecec;
+    color: #d32f2f;
+}
+/* Efek untuk menu yang sedang aktif */
+.navbar-nav-center a.active {
+    background-color: #fdecec;
+    color: #d32f2f;
+    border-bottom: 3px solid #d32f2f;
+    font-weight: 600;
+}
+/* Memastikan warna icon mengikuti warna teks link */
+.navbar-nav-center a i {
+    color: inherit;
+}
+
+.navbar-logo {
+    height: 46px;
+    width: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+    object-fit: contain;
+}
+
+/* Pastikan brand container fleksibel */
+.navbar-brand a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* ======================================== */
+/* STYLE UNTUK NAMA USER            */
+/* ======================================== */
+.navbar-user .user-name-link {
+    font-weight: 500;
+    text-decoration: none;
+    color: #333;
+}
+
+.navbar-user .user-name-link:hover {
+    color: #d32f2f;
+}
+
+/* ================================== */
+/* ATURAN RESPONSIVE (UNTUK HP)       */
+/* ================================== */
+@media (max-width: 991px) {
+    /* Menu tengah akan turun ke bawah dan memenuhi layar */
+    .navbar-container {
+        flex-wrap: wrap;
+    }
+
+    .navbar-nav-center {
+        order: 3; /* Pindahkan ke baris bawah */
+        width: 100%;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+        
+        position: static;
+        transform: none;
+        left: auto;
+        
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Sesuaikan tinggi navbar agar tidak terpotong */
+    .navbar {
+        height: auto;
+        padding-bottom: 10px;
+    }
+
+    body {
+        /* Beri ruang lebih banyak untuk navbar yang lebih tinggi */
+        padding-top: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Di layar sangat kecil, sembunyikan teks menu, sisakan icon */
+    .navbar-nav-center a span {
+        display: none;
+    }
+    .navbar-nav-center a {
+        padding: 8px 10px;
+    }
+}
